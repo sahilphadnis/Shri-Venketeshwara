@@ -1,405 +1,249 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shri Venketeshwara Bio Refineries & Bio-Fuels</title>
-<meta name="description" content="Extra Neutral Alcohol, Rectified Spirit and Impure Spirit from Shirala, Maharashtra, India. Trade enquiries from India and overseas.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Poppins:wght@400;500;600&display=swap" rel="stylesheet">
-<script>document.documentElement.className = "js";</script>
-<style>
-  :root {
-    --deep: #0f3323;
-    --green: #1f6b40;
-    --leaf: #8fc255;
-    --gold: #d8b45c;
-    --pale: #f1f6ec;
-    --line: #d2dfc8;
-    --ink: #1d2b24;
-    --grey: #55605a;
-  }
-  * { box-sizing: border-box; margin: 0; }
-  body { font: 400 17px/1.7 Poppins, "Segoe UI", sans-serif; color: var(--ink); background: #fff; }
-  img, svg { display: block; }
-  a { color: inherit; text-underline-offset: 4px; }
-  :focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
-  .wrap { width: min(1160px, 100% - 40px); margin-inline: auto; }
-  h1, h2 { font-family: Marcellus, Georgia, serif; font-weight: 400; line-height: 1.14; text-wrap: balance; }
-  h1 { font-size: clamp(2.4rem, 6vw, 4.6rem); }
-  h2 { font-size: clamp(1.8rem, 3.6vw, 2.8rem); color: var(--deep); margin-bottom: 20px; }
-  h3 { font-size: 1.15rem; font-weight: 600; color: var(--deep); margin-bottom: 6px; }
-  section { padding: 84px 0; }
-  .lead { max-width: 62ch; color: var(--grey); }
-  p + p { margin-top: 14px; }
-  .pale { background: var(--pale); }
-
-  .js .page { display: none; }
-  .js .page.on { display: block; }
-
-  header { background: #fff; border-bottom: 2px solid var(--gold); position: sticky; top: 0; z-index: 5; }
-  header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 4px 24px; padding: 10px 0; }
-  .logo { color: var(--deep); font-weight: 600; text-decoration: none; }
-  .logo img { width: 262px; height: 59px; object-fit: cover; }
-  nav { display: flex; flex-wrap: wrap; gap: 2px 20px; font-size: .93rem; }
-  nav a { text-decoration: none; padding: 5px 0; border-bottom: 2px solid transparent; }
-  nav a:hover, nav a[aria-current] { border-color: var(--green); color: var(--green); }
-
-  .hero, .title, .dark { background: var(--deep); color: #fff; }
-  .hero { position: relative; overflow: hidden; min-height: min(78vh, 700px); display: grid; align-items: center; padding: 72px 0; }
-  .hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; opacity: .32; }
-  .hero > svg { position: absolute; width: 760px; right: -170px; top: 50%; transform: translateY(-50%); opacity: .55; }
-  .hero .wrap { position: relative; }
-  .hero h1 { max-width: 10ch; }
-  .hero p { max-width: 48ch; margin: 22px 0 32px; font-size: 1.1rem; color: #e2ecdf; }
-  .title { padding: 72px 0 60px; }
-  .title h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); max-width: 18ch; }
-  .title p { max-width: 58ch; margin-top: 18px; color: #d8e5d6; }
-  .dark h2 { color: #fff; }
-  .dark p { max-width: 58ch; color: #d8e5d6; }
-  .dark .btn { margin-top: 28px; }
-
-  .btn { display: inline-block; border: 0; border-radius: 2px; padding: 14px 28px; background: var(--gold); color: var(--deep); font: inherit; font-weight: 600; text-decoration: none; cursor: pointer; }
-  .btn:hover { background: #e8c878; }
-
-  .two { display: grid; grid-template-columns: 1.15fr 1fr; gap: 64px; align-items: start; }
-  .three { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; }
-  .rule { border-top: 2px solid var(--gold); padding-top: 18px; }
-
-  .product { display: flex; flex-direction: column; background: #fff; border: 1px solid var(--line); border-top: 4px solid var(--green); padding: 30px; text-decoration: none; }
-  .product:hover { border-top-color: var(--gold); background: #fcfdf9; }
-  .product strong { font: 400 1.6rem/1.2 Marcellus, Georgia, serif; color: var(--deep); margin-bottom: 12px; }
-  .product em { font-style: normal; font-weight: 600; color: var(--green); margin-top: auto; padding-top: 20px; }
-
-  dl div { padding: 14px 0; border-bottom: 1px solid var(--line); }
-  dl div:first-child { border-top: 1px solid var(--line); }
-  dt { color: var(--grey); font-size: .92rem; }
-  dd { margin: 0; font-weight: 500; overflow-wrap: anywhere; }
-  .ticks { padding-left: 1.2em; }
-  .ticks li { padding: 4px 0; }
-  .ticks li::marker { color: var(--green); }
-  .photo { width: 100%; height: min(60vh, 520px); object-fit: cover; }
-
-  .list { list-style: none; padding: 0; border-top: 1px solid var(--line); }
-  .list li { padding: 18px 0; border-bottom: 1px solid var(--line); }
-
-  form { display: grid; gap: 16px; }
-  label { display: grid; gap: 5px; font-weight: 500; }
-  input, select, textarea { width: 100%; font: inherit; color: inherit; padding: 11px 12px; background: #fff; border: 1px solid #83958a; border-radius: 2px; }
-  form .btn { justify-self: start; }
-  form small { color: var(--grey); }
-  .status { min-height: 1.7em; }
-
-  footer { background: #0a2418; color: #cfddcf; padding: 48px 0; font-size: .92rem; }
-  footer .three > div > a { display: block; padding: 3px 0; }
-  footer strong { color: #fff; }
-
-  @media (max-width: 900px) {
-    header { position: static; }
-    .two, .three { grid-template-columns: 1fr; }
-    .two { gap: 36px; }
-    section { padding: 58px 0; }
-    .hero > svg { right: -420px; opacity: .35; }
-  }
-</style>
-</head>
-<body>
-
-<header>
-  <div class="wrap">
-    <a class="logo" href="#home"><img src="logo.png" alt="Shri Venketeshwara Bio Refineries & Bio-Fuels"></a>
-    <nav aria-label="Main">
-      <a href="#about">About</a>
-      <a href="#products">Products</a>
-      <a href="#sustainability">Sustainability</a>
-      <a href="#environment">Environmental Clearance</a>
-      <a href="#careers">Careers</a>
-      <a href="#media">Media</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<main>
-
-<!-- 1. HOME -->
-<div class="page" id="home">
-  <div class="hero">
-    <img src="hero.jpg" alt="" onerror="this.remove()">
-    <svg viewBox="-200 -200 400 400" fill="none" stroke="#d8b45c" stroke-width="1" aria-hidden="true">
-      <defs>
-        <g id="petal"><path d="M0-60Q46-120 0-190Q-46-120 0-60Z"/><path d="M0-75Q28-120 0-170Q-28-120 0-75Z"/><path d="M0-20Q18-42 0-62Q-18-42 0-20Z"/></g>
-        <g id="quarter"><use href="#petal"/><use href="#petal" transform="rotate(22.5)"/><use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(67.5)"/></g>
-      </defs>
-      <use href="#quarter"/><use href="#quarter" transform="rotate(90)"/><use href="#quarter" transform="rotate(180)"/><use href="#quarter" transform="rotate(270)"/>
-      <circle r="195"/><circle r="14"/>
-    </svg>
-    <div class="wrap">
-      <h1>In Harmony with Nature</h1>
-      <p>Extra Neutral Alcohol, Rectified Spirit and Impure Spirit from Shirala, Maharashtra, for trade buyers in India and around the world.</p>
-      <a class="btn" href="#products">View our products</a>
-    </div>
-  </div>
-
-  <section>
-    <div class="wrap two">
-      <div>
-        <h2>A Maharashtra company with a global outlook</h2>
-        <p class="lead">Shri Venketeshwara Bio Refineries & Bio-Fuels was incorporated in 2004. Our distillery is at the MIDC Shirala Growth Center in Sangli district, with a corporate office in Pune.</p>
-        <p><a href="#about">More about the company</a></p>
-      </div>
-      <dl>
-        <div><dt>Incorporated</dt><dd>2004</dd></div>
-        <div><dt>Distillery</dt><dd>Shirala, Sangli, India</dd></div>
-        <div><dt>Corporate office</dt><dd>Kothrud, Pune, India</dd></div>
-      </dl>
-    </div>
-  </section>
-
-  <section class="pale">
-    <div class="wrap">
-      <h2>Our products</h2>
-      <div class="three">
-        <a class="product" href="#ena"><strong>Extra Neutral Alcohol</strong><span>Highly purified alcohol with a neutral taste and smell.</span><em>View ENA</em></a>
-        <a class="product" href="#rectified-spirit"><strong>Rectified Spirit</strong><span>Concentrated alcohol for industrial use and further refining.</span><em>View Rectified Spirit</em></a>
-        <a class="product" href="#impure-spirit"><strong>Impure Spirit</strong><span>A separated spirit fraction for industrial use only.</span><em>View Impure Spirit</em></a>
-      </div>
-    </div>
-  </section>
-
-  <div class="dark">
-    <section class="wrap">
-      <h2>Sustainable Products. Responsible Growth.</h2>
-      <p>We work with farmers, and we provide cattle feed that supports the farming community around us.</p>
-      <a class="btn" href="#sustainability">See our approach</a>
-    </section>
-  </div>
-</div>
-
-<!-- 2. ABOUT -->
-<div class="page" id="about">
-  <div class="title"><div class="wrap"><h1>About us</h1><p>Distilling at Shirala, in the Sangli district of Maharashtra.</p></div></div>
+<!-- 12. THE DISTILLERY -->
+<div class="page" id="distillery">
+  <div class="title"><div class="wrap"><h1>The Distillery</h1><p>Our production site at the MIDC Shirala Growth Center, Sangli district.</p></div></div>
   <img class="photo" src="plant.jpg" alt="Our distillery at Shirala" onerror="this.remove()">
   <section>
-    <div class="wrap two">
-      <div>
-        <h2>Who we are</h2>
-        <p>Shri Venketeshwara Bio Refineries & Bio-Fuels Private Limited was incorporated in 2004. We supply alcohol products to trade and industrial buyers.</p>
-        <p>We aim to serve customers in India and overseas with clear specifications, proper documents and dependable communication.</p>
-        <p>Care for the environment and for the farmers we work with is central to how we want to grow.</p>
+    <div class="wrap">
+      <h2>How spirit is made</h2>
+      <div class="three">
+        <div class="rule"><h3>1. Preparation</h3><p>Raw material is prepared so that its sugars are available to the yeast.</p></div>
+        <div class="rule"><h3>2. Fermentation</h3><p>Yeast turns the sugars into alcohol, producing a liquid called wash.</p></div>
+        <div class="rule"><h3>3. Distillation</h3><p>Heat separates the alcohol from the wash and concentrates it.</p></div>
+        <div class="rule"><h3>4. Purification</h3><p>Further distillation removes impurities to reach the required grade.</p></div>
+        <div class="rule"><h3>5. Testing</h3><p>Samples are checked against the specification for the product.</p></div>
+        <div class="rule"><h3>6. Dispatch</h3><p>Spirit is loaded and sent out with the required excise documents.</p></div>
       </div>
-      <dl>
-        <div><dt>Legal name</dt><dd>Shri Venketeshwara Bio Refineries & Bio-Fuels Private Limited</dd></div>
-        <div><dt>CIN</dt><dd>U24116PN2004PTC019394</dd></div>
-        <div><dt>Distillery</dt><dd>Plot No. C-9, MIDC Shirala Growth Center</dd></div>
-      </dl>
     </div>
   </section>
+  <section class="pale"><div class="wrap"><h2>Plant details</h2><div data-specs="distillery"></div></div></section>
 </div>
 
-<!-- 3. PRODUCTS -->
-<div class="page" id="products">
-  <div class="title"><div class="wrap"><h1>Products</h1><p>Contact us for current specifications, availability and export enquiries.</p></div></div>
-  <section>
-    <div class="wrap three">
-      <a class="product" href="#ena"><strong>Extra Neutral Alcohol</strong><span>Used by makers of beverages, perfumes, cosmetics and medicines.</span><em>View ENA</em></a>
-      <a class="product" href="#rectified-spirit"><strong>Rectified Spirit</strong><span>Used in chemical manufacturing and as a feed for further purification.</span><em>View Rectified Spirit</em></a>
-      <a class="product" href="#impure-spirit"><strong>Impure Spirit</strong><span>Used in industrial applications that do not need purified alcohol.</span><em>View Impure Spirit</em></a>
-    </div>
-  </section>
-</div>
-
-<!-- 4. ENA -->
-<div class="page" id="ena">
-  <div class="title"><div class="wrap"><h1>Extra Neutral Alcohol</h1><p>Alcohol purified until very little taste or smell remains.</p></div></div>
-  <img class="photo" src="ena.jpg" alt="Extra Neutral Alcohol" onerror="this.remove()">
+<!-- 13. GRAIN NEUTRAL SPIRIT -->
+<div class="page" id="grain-neutral-spirit">
+  <div class="title"><div class="wrap"><h1>Grain Neutral Spirit</h1><p>The name many international buyers use for neutral alcohol made from grain.</p></div></div>
   <section>
     <div class="wrap two">
       <div>
         <h2>What it is</h2>
-        <p>Extra Neutral Alcohol, or ENA, goes through additional distillation to remove impurities that affect taste and smell. This makes it a clean base for other products.</p>
-        <p><a href="#products">Back to all products</a></p>
+        <p>Grain Neutral Spirit, or GNS, is highly purified alcohol made from grain. "Neutral" means it has very little taste, colour or smell of its own.</p>
+        <p>In India, the same type of spirit is usually sold as grain-based <a href="#ena">Extra Neutral Alcohol</a>.</p>
       </div>
       <div>
         <h3>Common uses</h3>
-        <ul class="ticks"><li>Alcoholic beverage manufacturing</li><li>Perfumes and cosmetics</li><li>Pharmaceutical products</li><li>Flavours and extracts</li></ul>
+        <ul class="ticks"><li>Vodka and gin production</li><li>Blended spirits</li><li>Flavours and extracts</li><li>Perfumes and cosmetics</li></ul>
         <p><a class="btn" href="#contact">Request a specification</a></p>
       </div>
     </div>
   </section>
+  <section class="pale"><div class="wrap"><h2>Specification</h2><div data-specs="gns"></div></div></section>
 </div>
 
-<!-- 5. RECTIFIED SPIRIT -->
-<div class="page" id="rectified-spirit">
-  <div class="title"><div class="wrap"><h1>Rectified Spirit</h1><p>Concentrated alcohol for industry and further refining.</p></div></div>
-  <img class="photo" src="rectified-spirit.jpg" alt="Rectified Spirit" onerror="this.remove()">
+<!-- 14. ETHANOL -->
+<div class="page" id="ethanol">
+  <div class="title"><div class="wrap"><h1>Ethanol</h1><p>Alcohol for fuel blending and industry.</p></div></div>
   <section>
     <div class="wrap two">
       <div>
         <h2>What it is</h2>
-        <p>Rectified Spirit is alcohol concentrated through repeated distillation. It can be used directly in industry or purified further to make ENA.</p>
-        <p><a href="#products">Back to all products</a></p>
+        <p>Ethanol is the alcohol found in every grade of spirit. The grades differ mainly in how much water and how many impurities remain.</p>
+        <p>Fuel blending needs anhydrous ethanol, which has had almost all of its water removed.</p>
       </div>
       <div>
         <h3>Common uses</h3>
-        <ul class="ticks"><li>Chemical manufacturing</li><li>Industrial solvents</li><li>Raw material for ENA</li></ul>
+        <ul class="ticks"><li>Blending with petrol</li><li>Chemical manufacturing</li><li>Solvents</li><li>Pharmaceutical processing</li></ul>
         <p><a class="btn" href="#contact">Request a specification</a></p>
       </div>
     </div>
   </section>
+  <section class="pale"><div class="wrap"><h2>Specification</h2><div data-specs="ethanol"></div></div></section>
 </div>
 
-<!-- 6. IMPURE SPIRIT -->
-<div class="page" id="impure-spirit">
-  <div class="title"><div class="wrap"><h1>Impure Spirit</h1><p>A spirit fraction for industrial buyers.</p></div></div>
-  <img class="photo" src="impure-spirit.jpg" alt="Impure Spirit" onerror="this.remove()">
+<!-- 15. EXPORT -->
+<div class="page" id="export">
+  <div class="title"><div class="wrap"><h1>Export</h1><p>We welcome enquiries from overseas buyers, subject to Indian export policy and the import rules of your country.</p></div></div>
   <section>
     <div class="wrap two">
+      <div><h2>Shipping details</h2><div data-specs="export"></div></div>
       <div>
-        <h2>What it is</h2>
-        <p>Impure Spirit is the fraction separated when alcohol is purified. It contains more of the impurities removed from higher-grade spirit.</p>
-        <p><strong>For industrial use only. Not fit for human consumption.</strong></p>
-        <p><a href="#products">Back to all products</a></p>
+        <h2>What to send us</h2>
+        <ul class="ticks"><li>Product and grade</li><li>Quantity and how often you need it</li><li>Destination country and port</li><li>Preferred packaging</li><li>Any specification or certificate you require</li></ul>
+        <p><a class="btn" href="#contact">Send an export enquiry</a></p>
       </div>
-      <div>
-        <h3>Common uses</h3>
-        <ul class="ticks"><li>Industrial solvents</li><li>Thinners and coatings</li><li>Other approved industrial uses</li></ul>
-        <p><a class="btn" href="#contact">Request a specification</a></p>
-      </div>
+    </div>
+  </section>
+  <section class="pale">
+    <div class="wrap">
+      <h2>Common questions</h2>
+      <details><summary>Is there a published price list?</summary><p>No. Prices depend on the product, quantity, packaging and destination, so please send an enquiry.</p></details>
+      <details><summary>Do shipments need special handling?</summary><p>Yes. High-strength alcohol is a flammable liquid and must be packed, labelled and shipped as dangerous goods.</p></details>
+      <details><summary>Does the buyer need a permit?</summary><p>Many countries require an import licence or permit for alcohol. Please check with your local authority before ordering.</p></details>
     </div>
   </section>
 </div>
 
-<!-- 7. SUSTAINABILITY -->
-<div class="page" id="sustainability">
-  <div class="title"><div class="wrap"><h1>Sustainable Products. Responsible Growth.</h1><p>Our work begins with farming, and we want it to give something back.</p></div></div>
-  <section>
-    <div class="wrap three">
-      <div class="rule"><h3>Working with farmers</h3><p>We procure seeds from farmers, linking our business with the agricultural community.</p></div>
-      <div class="rule"><h3>Cattle feed</h3><p>We provide cattle feed, supporting livestock owners and the wider farming ecosystem.</p></div>
-      <div class="rule"><h3>Responsible manufacturing</h3><p>We are committed to environmentally responsible practices at our distillery.</p></div>
-    </div>
-  </section>
-  <img class="photo" src="sustainability.jpg" alt="Farming near our distillery" onerror="this.remove()">
-  <div class="dark">
-    <section class="wrap">
-      <h2>Green Innovation for a Better Tomorrow</h2>
-      <p>Our environmental documents have their own page, where regulators, neighbours and customers can find them.</p>
-      <a class="btn" href="#environment">Environmental information</a>
-    </section>
-  </div>
-</div>
-
-<!-- 8. ENVIRONMENTAL CLEARANCE -->
-<div class="page" id="environment">
-  <div class="title"><div class="wrap"><h1>Environmental Clearance</h1><p>Company details and public documents relating to our Shirala distillery.</p></div></div>
-  <section>
-    <div class="wrap two">
-      <div>
-        <h2>Documents</h2>
-        <ul class="list" id="documents"></ul>
-        <p>For environmental queries, email <a href="mailto:info@venketeshwaraindustries.com?subject=Environmental%20query">info@venketeshwaraindustries.com</a>.</p>
-      </div>
-      <dl>
-        <div><dt>Company</dt><dd>Shri Venketeshwara Bio Refineries & Bio-Fuels Private Limited</dd></div>
-        <div><dt>CIN</dt><dd>U24116PN2004PTC019394</dd></div>
-        <div><dt>Site</dt><dd>Plot No. C-9, MIDC Shirala Growth Center, Shirala, Sangli, Maharashtra 415408</dd></div>
-        <div><dt>Products</dt><dd>Extra Neutral Alcohol, Rectified Spirit, Impure Spirit</dd></div>
-      </dl>
-    </div>
-  </section>
-</div>
-
-<!-- 9. CAREERS -->
-<div class="page" id="careers">
-  <div class="title"><div class="wrap"><h1>Careers</h1><p>Interested in working with us at Shirala or Pune? Send us your details.</p></div></div>
-  <section>
-    <div class="wrap two">
-      <form data-subject="Job application">
-        <h2>Apply</h2>
-        <label>Full name <input name="Name" autocomplete="name" required></label>
-        <label>Email <input name="Email" type="email" autocomplete="email" required></label>
-        <label>Phone <input name="Phone" type="tel" autocomplete="tel" required></label>
-        <label>Position or department <input name="Position" required></label>
-        <label>Preferred location <select name="Location"><option>Shirala</option><option>Pune</option><option>Either</option></select></label>
-        <label>Years of experience <input name="Experience" type="number" min="0" max="60"></label>
-        <label>Link to your CV (optional) <input name="CV link" type="url" placeholder="https://"></label>
-        <label>About you <textarea name="Message" rows="4" required></textarea></label>
-        <small>By applying, you agree that we may use these details to consider your application.</small>
-        <button class="btn">Submit application</button>
-        <p class="status" role="status"></p>
-      </form>
-      <div>
-        <h2>Current openings</h2>
-        <ul class="list" id="jobs"></ul>
-      </div>
-    </div>
-  </section>
-</div>
-
-<!-- 10. MEDIA -->
-<div class="page" id="media">
-  <div class="title"><div class="wrap"><h1>Media</h1><p>Coverage, press releases and company announcements.</p></div></div>
+<!-- 16. BLOG: copy an <article> block to add a post -->
+<div class="page" id="blog">
+  <div class="title"><div class="wrap"><h1>Blog</h1><p>Plain explanations of our products and industry.</p></div></div>
   <section>
     <div class="wrap">
-      <ul class="list" id="news"></ul>
-      <p>Media enquiries: <a href="mailto:info@venketeshwaraindustries.com?subject=Media%20enquiry">info@venketeshwaraindustries.com</a></p>
-    </div>
-  </section>
-</div>
 
-<!-- 11. CONTACT -->
-<div class="page" id="contact">
-  <div class="title"><div class="wrap"><h1>Contact us</h1><p>We welcome trade enquiries from India and overseas.</p></div></div>
-  <section>
-    <div class="wrap two">
-      <form data-subject="Website enquiry">
-        <h2>Send an enquiry</h2>
-        <label>Full name <input name="Name" autocomplete="name" required></label>
-        <label>Company <input name="Company" autocomplete="organization"></label>
-        <label>Country <input name="Country" autocomplete="country-name" required></label>
-        <label>Email <input name="Email" type="email" autocomplete="email" required></label>
-        <label>Phone, with country code <input name="Phone" type="tel" autocomplete="tel"></label>
-        <label>Product <select name="Product"><option>Extra Neutral Alcohol</option><option>Rectified Spirit</option><option>Impure Spirit</option><option>Other</option></select></label>
-        <label>Quantity and requirements <textarea name="Message" rows="4" required></textarea></label>
-        <button class="btn">Send enquiry</button>
-        <p class="status" role="status"></p>
-      </form>
-      <dl>
-        <div><dt>Distillery</dt><dd>Plot No. C-9, MIDC Shirala Growth Center, Shirala, Sangli, Maharashtra 415408, India</dd></div>
-        <div><dt>Corporate office</dt><dd>801, Kotibhaskar Business Court, Late G. A. Kulkarni Path, Opp. Karishma Society, Kothrud, Pune, Maharashtra 411038, India</dd></div>
-        <div><dt>Phone</dt><dd><a href="tel:+912067804852">+91 20 6780 4852</a></dd></div>
-        <div><dt>Email</dt><dd><a href="mailto:info@venketeshwaraindustries.com">info@venketeshwaraindustries.com</a></dd></div>
-      </dl>
+      <article>
+        <h2>Rectified Spirit, ENA and ethanol: what is the difference?</h2>
+        <p>All three contain the same alcohol. What separates them is how far they have been purified and how much water is left.</p>
+        <p><strong>Rectified Spirit</strong> has been concentrated by distillation. It still carries small amounts of other compounds, and it is often used in industry or refined further.</p>
+        <p><strong>Extra Neutral Alcohol</strong> goes through more purification to remove compounds that affect taste and smell. That suits beverages, perfumes and medicines.</p>
+        <p><strong>Anhydrous ethanol</strong> has had almost all its water removed. Ordinary distillation cannot do this alone, so an extra drying step is needed. This is the form blended with petrol.</p>
+        <p>When you enquire, tell us how you will use the product, so we can discuss the right grade.</p>
+      </article>
+
     </div>
   </section>
 </div>
 
 </main>
 
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<style>
+  .three { row-gap: 40px; }
+  .specs { width: 100%; border-collapse: collapse; }
+  .specs th, .specs td { text-align: left; vertical-align: top; padding: 13px 16px 13px 0; border-bottom: 1px solid var(--line); }
+  .specs th { width: 50%; font-weight: 400; color: var(--grey); }
+  .specs td { font-weight: 500; }
+  details { border-bottom: 1px solid var(--line); padding: 16px 0; }
+  summary { cursor: pointer; font-weight: 600; color: var(--deep); }
+  details p { margin-top: 10px; max-width: 65ch; }
+  article { max-width: 720px; }
+  article + article { margin-top: 64px; }
+  .foot { display: grid; grid-template-columns: 1.7fr 1fr 1fr 1fr; gap: 36px; }
+  .foot a { display: block; padding: 4px 0; text-decoration: none; }
+  .foot a:hover { text-decoration: underline; }
+  .foot h3 { color: var(--gold); font-size: 1rem; }
+  .social { display: flex; gap: 12px; margin-top: 22px; }
+  .social a { display: grid; place-items: center; width: 44px; height: 44px; padding: 0; border: 1px solid var(--gold); border-radius: 50%; color: var(--gold); font-size: 1.1rem; }
+  .social a:hover { background: var(--gold); color: var(--deep); text-decoration: none; }
+  @media (max-width: 900px) { .foot { grid-template-columns: 1fr 1fr; } .foot > div:first-child { grid-column: 1 / -1; } }
+</style>
+
 <footer>
-  <div class="wrap three">
+  <div class="wrap foot">
     <div>
       <p><strong>Shri Venketeshwara Bio Refineries & Bio-Fuels Private Limited</strong></p>
+      <p>MIDC Shirala Growth Center, Sangli, Maharashtra, India</p>
       <p>CIN: U24116PN2004PTC019394</p>
-      <p>© <span id="year">2026</span>. For trade enquiries only.</p>
+      <div class="social" id="social"></div>
     </div>
-    <div><a href="#ena">Extra Neutral Alcohol</a><a href="#rectified-spirit">Rectified Spirit</a><a href="#impure-spirit">Impure Spirit</a></div>
-    <div><a href="#environment">Environmental Clearance</a><a href="#careers">Careers</a><a href="#media">Media</a><a href="#contact">Contact</a></div>
+    <div>
+      <h3>Products</h3>
+      <a href="#products">All products</a>
+      <a href="#ena">Extra Neutral Alcohol</a>
+      <a href="#rectified-spirit">Rectified Spirit</a>
+      <a href="#impure-spirit">Impure Spirit</a>
+      <a href="#grain-neutral-spirit">Grain Neutral Spirit</a>
+      <a href="#ethanol">Ethanol</a>
+    </div>
+    <div>
+      <h3>Company</h3>
+      <a href="#about">About</a>
+      <a href="#distillery">The Distillery</a>
+      <a href="#sustainability">Sustainability</a>
+      <a href="#environment">Environmental Clearance</a>
+      <a href="#careers">Careers</a>
+    </div>
+    <div>
+      <h3>More</h3>
+      <a href="#export">Export</a>
+      <a href="#blog">Blog</a>
+      <a href="#media">Media</a>
+      <a href="#contact">Contact</a>
+    </div>
   </div>
+  <div class="wrap" style="margin-top:36px"><p>© <span id="year">2026</span> Shri Venketeshwara. For trade enquiries only.</p></div>
 </footer>
 
 <script>
   /* ===== EDIT THIS PART ===== */
 
   const EMAIL = "info@venketeshwaraindustries.com";
+  const FORM_URL = "";   // form service address, when you have one
 
-  // Leave empty to open the visitor's email app.
-  // Paste a form service address here to receive entries directly.
-  const FORM_URL = "";
+  // Paste each full page address between the quotes.
+  // An icon appears only when its address is filled in.
+  const SOCIAL = {
+    facebook: "",
+    instagram: "",
+    youtube: "",
+    linkedin: ""
+  };
 
-  // Upload each PDF to GitHub, then add a line like this inside the brackets:
+  // Type your own figures between the empty quotes.
+  // Empty ones show "On request".
+  const SPECS = {
+    ena: [
+      ["Ethanol content (% v/v)", ""],
+      ["Total impurities", ""],
+      ["Aldehydes, as acetaldehyde", ""],
+      ["Methanol", ""],
+      ["Ethyl acetate", ""],
+      ["Fusel oil", ""],
+      ["Acidity, as acetic acid", ""],
+      ["Residue on evaporation", ""],
+      ["Copper", ""],
+      ["Lead", ""],
+      ["Furfural", ""],
+      ["Permanganate reaction time", ""],
+      ["Raw material", ""],
+      ["CAS number", "64-17-5"],
+      ["Formula", "C₂H₅OH"],
+      ["Supply format", ""]
+    ],
+    rectified: [
+      ["Ethanol content (% v/v)", ""],
+      ["Acidity", ""],
+      ["Aldehydes", ""],
+      ["Methanol", ""],
+      ["Residue on evaporation", ""],
+      ["Supply format", ""]
+    ],
+    impure: [
+      ["Ethanol content (% v/v)", ""],
+      ["Main impurities", ""],
+      ["Appearance", ""],
+      ["Supply format", ""],
+      ["Use", "Industrial only. Not fit for human consumption."]
+    ],
+    gns: [
+      ["Ethanol content (% v/v)", ""],
+      ["Total impurities", ""],
+      ["Grain used", ""],
+      ["CAS number", "64-17-5"],
+      ["Formula", "C₂H₅OH"],
+      ["Supply format", ""]
+    ],
+    ethanol: [
+      ["Grades", ""],
+      ["Ethanol content (% v/v)", ""],
+      ["Water content", ""],
+      ["Raw material", ""],
+      ["CAS number", "64-17-5"],
+      ["Supply format", ""]
+    ],
+    distillery: [
+      ["Location", "Plot No. C-9, MIDC Shirala Growth Center"],
+      ["Production capacity", ""],
+      ["Raw material", ""],
+      ["Distillation system", ""],
+      ["Steam and power", ""]
+    ],
+    export: [
+      ["Origin", "Shirala, Maharashtra, India"],
+      ["Packaging", ""],
+      ["Delivery terms", ""],
+      ["Port of loading", ""],
+      ["Documents", ""],
+      ["HS code", "2207.10 (undenatured), 2207.20 (denatured)"]
+    ]
+  };
+
   // { title: "Compliance report, April to September 2026", link: "report-2026.pdf" },
   const DOCUMENTS = [
   ];
@@ -413,6 +257,44 @@
   ];
 
   /* ===== END OF EDITING ===== */
+
+  // Specification tables for the three original product pages
+  [["ena", "ena"], ["rectified-spirit", "rectified"], ["impure-spirit", "impure"]].forEach(function ([page, key]) {
+    document.getElementById(page).insertAdjacentHTML("beforeend",
+      '<section class="pale"><div class="wrap"><h2>Specification</h2><div data-specs="' + key + '"></div></div></section>');
+  });
+
+  document.querySelectorAll("[data-specs]").forEach(function (box) {
+    const table = document.createElement("table");
+    table.className = "specs";
+    SPECS[box.dataset.specs].forEach(function ([name, value]) {
+      const row = table.insertRow();
+      const th = document.createElement("th");
+      th.scope = "row";
+      th.textContent = name;
+      row.append(th);
+      row.insertCell().textContent = value || "On request";
+    });
+    box.append(table);
+  });
+
+  // Extra cards on the Products page
+  document.querySelector("#products .three").insertAdjacentHTML("beforeend",
+    '<a class="product" href="#grain-neutral-spirit"><strong>Grain Neutral Spirit</strong><span>The international name for neutral alcohol made from grain.</span><em>View GNS</em></a>' +
+    '<a class="product" href="#ethanol"><strong>Ethanol</strong><span>Alcohol for fuel blending and industrial use.</span><em>View Ethanol</em></a>');
+
+  // Social media icons
+  const ICONS = { facebook: ["Facebook", "fa-facebook-f"], instagram: ["Instagram", "fa-instagram"], youtube: ["YouTube", "fa-youtube"], linkedin: ["LinkedIn", "fa-linkedin-in"] };
+  Object.keys(ICONS).forEach(function (key) {
+    if (!SOCIAL[key]) return;
+    const a = document.createElement("a");
+    a.href = SOCIAL[key];
+    a.target = "_blank";
+    a.rel = "noopener";
+    a.setAttribute("aria-label", ICONS[key][0]);
+    a.innerHTML = '<i class="fa-brands ' + ICONS[key][1] + '" aria-hidden="true"></i>';
+    document.getElementById("social").append(a);
+  });
 
   function fill(id, items, emptyText) {
     const ul = document.getElementById(id);
@@ -439,11 +321,11 @@
 
   const pages = [...document.querySelectorAll(".page")];
   const siteName = document.title;
+  const PARENT = { "ena": "products", "rectified-spirit": "products", "impure-spirit": "products", "grain-neutral-spirit": "products", "ethanol": "products", "export": "products", "distillery": "about", "blog": "media" };
   function show() {
-    const id = location.hash.slice(1);
-    const page = pages.find(p => p.id === id) || pages[0];
+    const page = pages.find(p => p.id === location.hash.slice(1)) || pages[0];
     pages.forEach(p => p.classList.toggle("on", p === page));
-    const section = ["ena", "rectified-spirit", "impure-spirit"].includes(page.id) ? "products" : page.id;
+    const section = PARENT[page.id] || page.id;
     document.querySelectorAll("nav a").forEach(function (a) {
       if (a.hash === "#" + section) a.setAttribute("aria-current", "page");
       else a.removeAttribute("aria-current");
